@@ -1,0 +1,32 @@
+{
+  "name": "@query-bean/react",
+  "version": "0.0.1",
+  "description": "",
+  "keywords": [
+    "query",
+    "string",
+    "query",
+    "string",
+    "parameter",
+    "query",
+    "parameter"
+  ],
+  "homepage": "https://github.com/logiczsniper/query-bean#readme",
+  "bugs": {
+    "url": "https://github.com/logiczsniper/query-bean/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/logiczsniper/query-bean.git"
+  },
+  "license": "MPL-2.0",
+  "author": "Logan Czernel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}
